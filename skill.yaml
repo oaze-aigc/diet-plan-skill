@@ -1,0 +1,6 @@
+name: "diet_plan"
+title: "减脂食谱"
+description: "触发词「帮我做减脂食谱」。把「想瘦」变成一份能吃饱、能坚持的食谱：热量算清、蛋白质够、外食有替代。"
+category: "Life"
+include_in_prompt: true
+version: "0.1.0"
